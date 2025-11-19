@@ -127,7 +127,7 @@ function updateDisplay() {
     
     // Update total
     const total = calculateTotal();
-    totalAmountElement.textContent = Total: $${total.toFixed(2)};
+    totalAmountElement.textContent = `Total: $${total.toFixed(2)}`;
     
     // Show/hide table based on whether there are expenses
     document.getElementById('expenseTable').style.display = 
